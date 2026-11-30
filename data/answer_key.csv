@@ -76,25 +76,28 @@ AK0074,break,FEE_MISMATCH,FEE,WFW00000041,2026-02-23,15.0,bank wire fee above sc
 AK0075,break,FEE_MISMATCH,FEE,WFW00000046,2026-03-02,15.0,bank wire fee above schedule
 AK0076,break,FEE_MISMATCH,FEE,WFW00000059,2026-04-03,15.0,bank wire fee above schedule
 AK0077,break,TIMING,WIRE,W00000063,2026-04-16,14680.38,bank value dated one business day late
-AK0078,break,FEE_MISMATCH,FEE,WFW00000064,2026-04-20,15.0,bank wire fee above schedule
-AK0079,break,FEE_MISMATCH,FEE,WFW00000072,2026-05-05,15.0,bank wire fee above schedule
-AK0080,break,TIMING,WIRE,W00000080,2026-06-01,23096.09,bank value dated one business day late
-AK0081,break,TIMING,WIRE,W00000090,2026-07-01,18500.0,bank value dated one business day late
-AK0082,break,DUPLICATE_BANK,WIRE,W00000097,2026-07-27,9190.23,bank sent the wire twice
-AK0083,break,FEE_MISMATCH,FEE,WFW00000118,2026-09-16,15.0,bank wire fee above schedule
-AK0084,break,FEE_MISMATCH,FEE,AFEE202603,2026-03-31,75.0,monthly analysis fee above schedule
-AK0085,control,MISSING_SIGNOFF,CONTROL,2025-12-26,2025-12-26,0.0,no reviewer sign-off recorded
-AK0086,control,LATE_SIGNOFF,CONTROL,2026-03-09,2026-03-09,0.0,review signed more than 2 business days late
-AK0087,control,SOD_RECON,CONTROL,2026-03-10,2026-03-10,0.0,preparer and reviewer are the same person
-AK0088,control,MISSING_SIGNOFF,CONTROL,2026-03-17,2026-03-17,0.0,no reviewer sign-off recorded
-AK0089,control,SOD_RECON,CONTROL,2026-04-09,2026-04-09,0.0,preparer and reviewer are the same person
-AK0090,control,LATE_SIGNOFF,CONTROL,2026-04-23,2026-04-23,0.0,review signed more than 2 business days late
-AK0091,control,SOD_RECON,CONTROL,2026-05-11,2026-05-11,0.0,preparer and reviewer are the same person
-AK0092,control,LATE_SIGNOFF,CONTROL,2026-06-12,2026-06-12,0.0,review signed more than 2 business days late
-AK0093,control,SOD_RECON,CONTROL,2026-07-06,2026-07-06,0.0,preparer and reviewer are the same person
-AK0094,control,MISSING_SIGNOFF,CONTROL,2026-07-13,2026-07-13,0.0,no reviewer sign-off recorded
-AK0095,control,LATE_SIGNOFF,CONTROL,2026-07-23,2026-07-23,0.0,review signed more than 2 business days late
-AK0096,control,SOD_RECON,CONTROL,2026-07-30,2026-07-30,0.0,preparer and reviewer are the same person
-AK0097,control,SOD_RECON,CONTROL,2026-08-28,2026-08-28,0.0,preparer and reviewer are the same person
-AK0098,control,MISSING_SIGNOFF,CONTROL,2026-09-22,2026-09-22,0.0,no reviewer sign-off recorded
-AK0099,control,MISSING_SIGNOFF,CONTROL,2026-10-22,2026-10-22,0.0,no reviewer sign-off recorded
+AK0078,break,TIMING,FEE,WFW00000063,2026-04-16,25.0,wire fee posted with the late wire
+AK0079,break,FEE_MISMATCH,FEE,WFW00000064,2026-04-20,15.0,bank wire fee above schedule
+AK0080,break,FEE_MISMATCH,FEE,WFW00000072,2026-05-05,15.0,bank wire fee above schedule
+AK0081,break,TIMING,WIRE,W00000080,2026-06-01,23096.09,bank value dated one business day late
+AK0082,break,TIMING,FEE,WFW00000080,2026-06-01,25.0,wire fee posted with the late wire
+AK0083,break,TIMING,WIRE,W00000090,2026-07-01,18500.0,bank value dated one business day late
+AK0084,break,TIMING,FEE,WFW00000090,2026-07-01,25.0,wire fee posted with the late wire
+AK0085,break,DUPLICATE_BANK,WIRE,W00000097,2026-07-27,9190.23,bank sent the wire twice
+AK0086,break,FEE_MISMATCH,FEE,WFW00000118,2026-09-16,15.0,bank wire fee above schedule
+AK0087,break,FEE_MISMATCH,FEE,AFEE202603,2026-03-31,75.0,monthly analysis fee above schedule
+AK0088,control,MISSING_SIGNOFF,CONTROL,2025-12-26,2025-12-26,0.0,no reviewer sign-off recorded
+AK0089,control,LATE_SIGNOFF,CONTROL,2026-03-09,2026-03-09,0.0,review signed more than 2 business days late
+AK0090,control,SOD_RECON,CONTROL,2026-03-10,2026-03-10,0.0,preparer and reviewer are the same person
+AK0091,control,MISSING_SIGNOFF,CONTROL,2026-03-17,2026-03-17,0.0,no reviewer sign-off recorded
+AK0092,control,SOD_RECON,CONTROL,2026-04-09,2026-04-09,0.0,preparer and reviewer are the same person
+AK0093,control,LATE_SIGNOFF,CONTROL,2026-04-23,2026-04-23,0.0,review signed more than 2 business days late
+AK0094,control,SOD_RECON,CONTROL,2026-05-11,2026-05-11,0.0,preparer and reviewer are the same person
+AK0095,control,LATE_SIGNOFF,CONTROL,2026-06-12,2026-06-12,0.0,review signed more than 2 business days late
+AK0096,control,SOD_RECON,CONTROL,2026-07-06,2026-07-06,0.0,preparer and reviewer are the same person
+AK0097,control,MISSING_SIGNOFF,CONTROL,2026-07-13,2026-07-13,0.0,no reviewer sign-off recorded
+AK0098,control,LATE_SIGNOFF,CONTROL,2026-07-23,2026-07-23,0.0,review signed more than 2 business days late
+AK0099,control,SOD_RECON,CONTROL,2026-07-30,2026-07-30,0.0,preparer and reviewer are the same person
+AK0100,control,SOD_RECON,CONTROL,2026-08-28,2026-08-28,0.0,preparer and reviewer are the same person
+AK0101,control,MISSING_SIGNOFF,CONTROL,2026-09-22,2026-09-22,0.0,no reviewer sign-off recorded
+AK0102,control,MISSING_SIGNOFF,CONTROL,2026-10-22,2026-10-22,0.0,no reviewer sign-off recorded

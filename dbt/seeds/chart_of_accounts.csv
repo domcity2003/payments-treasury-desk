@@ -1,0 +1,13 @@
+account,name,type,normal_side
+1010,Cash - Operating,asset,debit
+1015,Transfers in transit,asset,debit
+1020,Cash - Settlement,asset,debit
+1100,Processor receivable,asset,debit
+1900,Suspense - unidentified items,asset,debit
+2000,Merchant payable,liability,credit
+3000,Equity and funding,equity,credit
+4000,Revenue - processing markup,revenue,credit
+4100,Revenue - subscription fees,revenue,credit
+5000,Processor fees,expense,debit
+5200,Bank fees,expense,debit
+6000,Operating expenses,expense,debit

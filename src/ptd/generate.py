@@ -28,6 +28,7 @@ WIRE_FEE_C, WIRE_FEE_BAD_C = 2500, 4000
 ACCT_FEE_C, ACCT_FEE_BAD_C = 35000, 42500
 OPEN_OPS_C, OPEN_SET_C = 120_000_000, 50_000_000
 SET_BUFFER_C = 60_000_000
+BLANK_REF_RATE = 0.04                       # share of bank ACH lines that arrive without a trace number
 
 INJECT = dict(card_timing=10, card_fee=10, card_cutoff=2, card_benign=12, unrec_cb=8,
               ach_timing=12, ach_dup_ledger=4, ach_dup_bank=3, missing_return=8,
@@ -273,7 +274,6 @@ def run(seed: int = SEED, verbose: bool = True) -> dict:
             appr = "clerk1" if i in sod_manual_idx else "mgr1"
             e_in = "SUSP_IN" if sign > 0 else "SUSP_OUT"
             ev(pdate, e_in, "SUSPENSE", r.trace, r.trace, r.merchant, r.amt, created="clerk1", approved=appr)
-            ledger[-1]["event_id"] = ledger[-1]["event_id"]
             if i in sod_manual_idx:
                 ak("SOD_MANUAL_JE", "CONTROL", ledger[-1]["event_id"], pdate, r.amt, category="control",
                    note="manual suspense journal created and approved by the same user")
@@ -333,6 +333,8 @@ def run(seed: int = SEED, verbose: bool = True) -> dict:
             fee_c = WIRE_FEE_BAD_C if i in wire_fee else WIRE_FEE_C
             bk(bdate, OPS, 698, -fee_c, fee_key, f"WIRE FEE {wr['ref']}")
             ev(wr["date"], "BANK_FEE", "FEE", fee_key, wr["ref"], "", WIRE_FEE_C)
+            if i in wire_timing:
+                ak("TIMING", "FEE", fee_key, wr["date"], WIRE_FEE_C, note="wire fee posted with the late wire")
             if i in wire_fee:
                 ak("FEE_MISMATCH", "FEE", fee_key, wr["date"], fee_c - WIRE_FEE_C, note="bank wire fee above schedule")
     pd.DataFrame(conf).to_csv(RAW / "wires" / "wire_confirmations.csv", index=False)
@@ -376,14 +378,18 @@ def run(seed: int = SEED, verbose: bool = True) -> dict:
     run_bal = {OPS: OPEN_OPS_C, SET: OPEN_SET_C}
     bdf = bdf.sort_values(["date", "account"], kind="stable").reset_index(drop=True)
     min_bal = {OPS: 10**18, SET: 10**18}
+    rng_blank = np.random.default_rng(seed + 1)   # separate stream so other draws are unchanged
     for d in win:
         day = bdf[bdf.date == d]
         accts = []
         for a in (OPS, SET):
             items = []
             for r in day[day.account == a].itertuples():
+                cref = r.custref
+                if r.text.startswith(("ACH PAYOUT", "ACH COLLECTION")) and rng_blank.random() < BLANK_REF_RATE:
+                    cref = ""        # bank dropped the trace number: the matcher must infer it
                 items.append(dict(type=r.type, amount_c=abs(r.amount_c), bankref=f"BK{nxt('bank'):08d}",
-                                  custref=r.custref, text=r.text.replace(",", " ")))
+                                  custref=cref, text=r.text.replace(",", " ")))
             o = run_bal[a]
             run_bal[a] += int(day[day.account == a].amount_c.sum())
             min_bal[a] = min(min_bal[a], run_bal[a])

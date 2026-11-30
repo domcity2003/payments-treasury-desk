@@ -1,0 +1,43 @@
+version: 2
+models:
+  - name: stg_ledger_events
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: event_type
+        tests:
+          - not_null
+          - relationships: {to: ref('posting_rules'), field: event_type}
+      - name: post_date
+        tests: [not_null]
+      - name: stream
+        tests:
+          - accepted_values:
+              values: [CARD, CARD_SALE, CHARGEBACK, ACH, RETURN, WIRE, FEE, TRANSFER, OPENING, SUSPENSE]
+  - name: stg_processor_batches
+    columns:
+      - name: batch_id
+        tests: [unique, not_null]
+  - name: stg_nacha_entries
+    columns:
+      - name: trace
+        tests: [unique, not_null]
+      - name: direction
+        tests:
+          - accepted_values: {values: [credit, debit]}
+  - name: stg_wire_confirmations
+    columns:
+      - name: wire_ref
+        tests: [unique, not_null]
+  - name: stg_bank_txns
+    columns:
+      - name: bank_txn_id
+        tests: [unique, not_null]
+      - name: bank_ref
+        tests: [unique, not_null]
+      - name: account
+        tests:
+          - accepted_values: {values: ['000100001', '000100002']}
+      - name: stream
+        tests:
+          - accepted_values: {values: [CARD, ACH, RETURN, WIRE, FEE, TRANSFER]}

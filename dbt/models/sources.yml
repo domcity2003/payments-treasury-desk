@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: ledger_events
+      - name: processor_rows
+      - name: nacha_entries
+      - name: ach_returns
+      - name: wire_confirmations
+      - name: bai2_balances
+      - name: bai2_txns
+      - name: recon_signoffs

@@ -1,0 +1,21 @@
+version: 2
+models:
+  - name: rec_exceptions
+    columns:
+      - name: exception_id
+        tests: [unique, not_null]
+      - name: reason_code
+        tests:
+          - not_null
+          - accepted_values:
+              values: [DUPLICATE_LEDGER, DUPLICATE_BANK, MISSING_RETURN, UNRECORDED_CHARGEBACK, UNRECORDED_IN_LEDGER,
+                       TIMING, CUTOFF, LEDGER_DATE_DIFF, FEE_MISMATCH, AMOUNT_DIFF, BANK_AMOUNT_DIFF,
+                       UNEXPLAINED_CARD_DIFF, NOT_IN_BANK, NOT_IN_NETWORK]
+      - name: aging_bucket
+        tests:
+          - not_null
+          - accepted_values: {values: ['0-1d', '2-3d', '4-7d', '8-30d', '31d+']}
+  - name: rec_items
+    tests:
+      - unique:
+          column_name: "stream || '|' || key"

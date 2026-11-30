@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: fct_journal_lines
+    columns:
+      - name: entry_id
+        tests: [not_null]
+      - name: account
+        tests:
+          - not_null
+          - relationships: {to: ref('chart_of_accounts'), field: account}
+      - name: side
+        tests:
+          - accepted_values: {values: [debit, credit]}
+      - name: amount
+        tests: [not_null]
+  - name: fct_journal_entries
+    columns:
+      - name: entry_id
+        tests: [unique, not_null]
+  - name: gl_daily

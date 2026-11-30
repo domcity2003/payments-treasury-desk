@@ -1,0 +1,7 @@
+payments_desk:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('PTD_DB', '../warehouse/ptd.duckdb') }}"
+      threads: 4

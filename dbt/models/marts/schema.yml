@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: mart_cash_position_daily
+    columns:
+      - name: bank_closing
+        tests: [not_null]
+      - name: ledger_balance
+        tests: [not_null]
+  - name: mart_daily_net_flow
+    columns:
+      - name: flow_date
+        tests: [unique, not_null]
+  - name: mart_suspense_aging
+    columns:
+      - name: key
+        tests: [unique, not_null]
+  - name: mart_control_tests
+    columns:
+      - name: control_id
+        tests: [unique, not_null]

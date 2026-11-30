@@ -1,0 +1,25 @@
+name: payments_desk
+version: "1.0.0"
+config-version: 2
+profile: payments_desk
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target"]
+
+vars:
+  recon_tolerance: 0.05
+  suspense_limit_days: 30
+  signoff_limit_days: 5
+
+models:
+  payments_desk:
+    staging: {+materialized: view, +schema: staging}
+    ledger: {+materialized: table, +schema: ledger}
+    recon: {+materialized: table, +schema: recon}
+    marts: {+materialized: table, +schema: marts}
+seeds:
+  payments_desk:
+    +schema: ref
