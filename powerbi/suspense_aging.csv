@@ -1,0 +1,9 @@
+key,parked_date,cleared_date,event_type,amount,created_by,approved_by,age_days,still_open,over_limit
+123456780000972,2025-12-15,,SUSP_IN,6690.13,clerk1,clerk1,319,True,True
+123456780002060,2026-01-26,,SUSP_IN,2335.17,clerk1,mgr1,277,True,True
+123456780002746,2026-02-19,2026-02-27,SUSP_IN,4554.61,clerk1,mgr1,8,False,False
+123456780010139,2026-03-06,,SUSP_OUT,456.0,clerk1,mgr1,238,True,True
+123456780003263,2026-03-10,2026-03-16,SUSP_IN,4473.74,clerk1,mgr1,6,False,False
+123456780003327,2026-03-12,2026-03-27,SUSP_IN,6814.82,clerk1,clerk1,15,False,False
+123456780006301,2026-06-26,2026-07-24,SUSP_IN,3150.71,clerk1,mgr1,28,False,False
+123456780010390,2026-09-08,2026-09-14,SUSP_OUT,266.0,clerk1,mgr1,6,False,False

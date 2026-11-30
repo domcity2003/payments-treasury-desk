@@ -8,3 +8,4 @@ dbt/dbt_packages/
 logs/
 *.pyc
 .pytest_cache/
+data/answer_key.csv

@@ -1,0 +1,8 @@
+control_id,test,population,exceptions
+PTD-C01,Every journal entry balances,372162,0
+PTD-C02,Daily recon has a reviewer sign-off,248,5
+PTD-C03,Review signed within 5 days of recon date,243,4
+PTD-C04,Preparer is not the reviewer,243,6
+PTD-C05,Manual journals approved by someone else,13,2
+PTD-C06,Suspense items cleared within 30 days,8,3
+PTD-C07,Transfers in transit net to zero each day,31,0

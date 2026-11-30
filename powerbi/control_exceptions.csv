@@ -1,0 +1,21 @@
+control_id,exception_type,key,detail
+PTD-C04,SOD_RECON,2026-03-10,preparer ben also reviewed
+PTD-C04,SOD_RECON,2026-04-09,preparer ben also reviewed
+PTD-C04,SOD_RECON,2026-05-11,preparer ana also reviewed
+PTD-C04,SOD_RECON,2026-07-06,preparer chris also reviewed
+PTD-C04,SOD_RECON,2026-07-30,preparer ana also reviewed
+PTD-C04,SOD_RECON,2026-08-28,preparer ben also reviewed
+PTD-C02,MISSING_SIGNOFF,2025-12-26,no reviewer sign-off
+PTD-C02,MISSING_SIGNOFF,2026-03-17,no reviewer sign-off
+PTD-C02,MISSING_SIGNOFF,2026-07-13,no reviewer sign-off
+PTD-C02,MISSING_SIGNOFF,2026-09-22,no reviewer sign-off
+PTD-C02,MISSING_SIGNOFF,2026-10-22,no reviewer sign-off
+PTD-C03,LATE_SIGNOFF,2026-03-09,reviewed 7 days after recon date
+PTD-C03,LATE_SIGNOFF,2026-04-23,reviewed 7 days after recon date
+PTD-C03,LATE_SIGNOFF,2026-06-12,reviewed 10 days after recon date
+PTD-C03,LATE_SIGNOFF,2026-07-23,reviewed 7 days after recon date
+PTD-C05,SOD_MANUAL_JE,E0371774,created and approved by clerk1
+PTD-C05,SOD_MANUAL_JE,E0371792,created and approved by clerk1
+PTD-C06,SUSPENSE_OVER_LIMIT,123456780000972,age 319 days
+PTD-C06,SUSPENSE_OVER_LIMIT,123456780002060,age 277 days
+PTD-C06,SUSPENSE_OVER_LIMIT,123456780010139,age 238 days

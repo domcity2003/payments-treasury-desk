@@ -1,0 +1,325 @@
+{
+  "data": {
+    "sales": 181163,
+    "chargebacks": 634,
+    "payouts": 9950,
+    "ledger_events": 372162,
+    "bank_items": 11030,
+    "injected_breaks": 73,
+    "injected_controls": 17,
+    "min_ops_bal": 1106149.93,
+    "min_set_bal": 217681.0,
+    "end_ops": 3492491.2,
+    "end_set": 600041.49
+  },
+  "loaded": {
+    "ledger_events": 372162,
+    "processor_rows": 180468,
+    "nacha_entries": 10430,
+    "ach_returns": 47,
+    "wire_confirmations": 134,
+    "bai2_balances": 498,
+    "bai2_txns": 11030,
+    "recon_signoffs": 248,
+    "answer_key": 102
+  },
+  "dbt": {
+    "tests_total": 48,
+    "tests_passed": 48,
+    "models_total": 23,
+    "models_ok": 23
+  },
+  "recon": {
+    "injected_breaks": 73,
+    "found_breaks": 73,
+    "missed_breaks": 0,
+    "recall_pct": 100.0,
+    "exceptions_total": 73,
+    "false_alarms": 0,
+    "precision_pct": 100.0,
+    "benign_injected": 12,
+    "benign_flagged": 0,
+    "control_injected": 17,
+    "control_found": 17,
+    "control_false_alarms": 0,
+    "suspense_over_limit": 3,
+    "by_type": [
+      {
+        "break_type": "CUTOFF",
+        "injected": 2,
+        "found": 2
+      },
+      {
+        "break_type": "DUPLICATE_BANK",
+        "injected": 4,
+        "found": 4
+      },
+      {
+        "break_type": "DUPLICATE_LEDGER",
+        "injected": 4,
+        "found": 4
+      },
+      {
+        "break_type": "FEE_MISMATCH",
+        "injected": 19,
+        "found": 19
+      },
+      {
+        "break_type": "MISSING_RETURN",
+        "injected": 8,
+        "found": 8
+      },
+      {
+        "break_type": "TIMING",
+        "injected": 28,
+        "found": 28
+      },
+      {
+        "break_type": "UNRECORDED_CHARGEBACK",
+        "injected": 8,
+        "found": 8
+      }
+    ],
+    "false_alarm_detail": {}
+  },
+  "recon_half_cent": {
+    "injected_breaks": 73,
+    "found_breaks": 73,
+    "missed_breaks": 0,
+    "recall_pct": 100.0,
+    "exceptions_total": 85,
+    "false_alarms": 12,
+    "precision_pct": 85.9,
+    "benign_injected": 12,
+    "benign_flagged": 12,
+    "control_injected": 17,
+    "control_found": 17,
+    "control_false_alarms": 0,
+    "suspense_over_limit": 3,
+    "by_type": [
+      {
+        "break_type": "CUTOFF",
+        "injected": 2,
+        "found": 2
+      },
+      {
+        "break_type": "DUPLICATE_BANK",
+        "injected": 4,
+        "found": 4
+      },
+      {
+        "break_type": "DUPLICATE_LEDGER",
+        "injected": 4,
+        "found": 4
+      },
+      {
+        "break_type": "FEE_MISMATCH",
+        "injected": 19,
+        "found": 19
+      },
+      {
+        "break_type": "MISSING_RETURN",
+        "injected": 8,
+        "found": 8
+      },
+      {
+        "break_type": "TIMING",
+        "injected": 28,
+        "found": 28
+      },
+      {
+        "break_type": "UNRECORDED_CHARGEBACK",
+        "injected": 8,
+        "found": 8
+      }
+    ],
+    "false_alarm_detail": {
+      "UNEXPLAINED_CARD_DIFF": 12
+    }
+  },
+  "warehouse": {
+    "journal_entries": 372162,
+    "journal_lines": 1105072,
+    "unbalanced_entries": 0,
+    "recon_items": 11660,
+    "recon_items_matched": 11587,
+    "bank_lines": 11030,
+    "bank_lines_missing_key": 422,
+    "bank_lines_key_inferred": 422,
+    "open_exceptions": 45,
+    "max_book_minus_bank": 372188.9,
+    "controls": [
+      {
+        "control_id": "PTD-C01",
+        "test": "Every journal entry balances",
+        "population": 372162,
+        "exceptions": 0
+      },
+      {
+        "control_id": "PTD-C02",
+        "test": "Daily recon has a reviewer sign-off",
+        "population": 248,
+        "exceptions": 5
+      },
+      {
+        "control_id": "PTD-C03",
+        "test": "Review signed within 5 days of recon date",
+        "population": 243,
+        "exceptions": 4
+      },
+      {
+        "control_id": "PTD-C04",
+        "test": "Preparer is not the reviewer",
+        "population": 243,
+        "exceptions": 6
+      },
+      {
+        "control_id": "PTD-C05",
+        "test": "Manual journals approved by someone else",
+        "population": 13,
+        "exceptions": 2
+      },
+      {
+        "control_id": "PTD-C06",
+        "test": "Suspense items cleared within 30 days",
+        "population": 8,
+        "exceptions": 3
+      },
+      {
+        "control_id": "PTD-C07",
+        "test": "Transfers in transit net to zero each day",
+        "population": 31,
+        "exceptions": 0
+      }
+    ],
+    "aging": {
+      "31d+": 43,
+      "8-30d": 2,
+      "0-1d": 27,
+      "4-7d": 1
+    },
+    "reasons": {
+      "TIMING": 28,
+      "FEE_MISMATCH": 19,
+      "MISSING_RETURN": 8,
+      "UNRECORDED_CHARGEBACK": 8,
+      "DUPLICATE_BANK": 4,
+      "DUPLICATE_LEDGER": 4,
+      "CUTOFF": 2
+    }
+  },
+  "treasury_synthetic": {
+    "backtest": {
+      "origins": 14,
+      "obs": 182,
+      "weekly_mae_model": 32635,
+      "weekly_mae_naive": 26190,
+      "weekly_mae_naive_last_week": 44061,
+      "weekly_improvement_pct": -24.6,
+      "weekly_mae_diff_ci95": [
+        -8854,
+        -4431
+      ],
+      "cum13_mae_model": 91055,
+      "cum13_mae_naive": 97952,
+      "cum13_improvement_pct": 7.0,
+      "coverage80_weekly_pct": 94.5,
+      "coverage90_weekly_pct": 97.8,
+      "coverage90_cum13_pct": 100.0,
+      "daily_mae_model": 55021,
+      "daily_mae_naive20": 60319,
+      "daily_improvement_pct": 8.8,
+      "daily_test_days": 125
+    },
+    "cash_ranges": {
+      "start_cash": 4092533,
+      "as_of": "2026-10-30",
+      "forecast_from": "2026-11-02",
+      "forecast_to": "2027-01-29",
+      "end_balance_p05": 2854390,
+      "end_balance_p50": 3598743,
+      "end_balance_p95": 4352624,
+      "lowest_balance_p05": 2705045,
+      "daily_flow_var95": 114393,
+      "daily_resid_sd": 97393,
+      "prob_cash_below_start_pct": 85.7
+    },
+    "coefficients": {
+      "const": -21744.2,
+      "tue": -16054.7,
+      "wed": 94844.6,
+      "thu": -16131.5,
+      "fri": 30980.6,
+      "first_bday": -13755.2,
+      "mid_payroll": -49330.3,
+      "last_bday": -9919.7,
+      "month_end_window": -5244.8
+    }
+  },
+  "treasury_dts": {
+    "series": {
+      "first": "2021-10-01",
+      "last": "2026-11-25",
+      "n": 1290,
+      "last_value_musd": 923563.0,
+      "min_musd": 22892.0,
+      "max_musd": 1052530.0
+    },
+    "horizons": {
+      "1": {
+        "test_origins": 537,
+        "test_from": "2024-10-01",
+        "test_to": "2026-11-24",
+        "mae_model": 24133,
+        "mae_naive": 27425,
+        "mae_drift": 27434,
+        "rmse_model": 34047,
+        "rmse_naive": 38802,
+        "mape_model_pct": 3.62,
+        "mape_naive_pct": 4.12,
+        "improvement_vs_naive_pct": 12.0,
+        "mae_diff_ci95": [
+          2153,
+          4515
+        ],
+        "coverage80_pct": 74.9
+      },
+      "5": {
+        "test_origins": 533,
+        "test_from": "2024-10-01",
+        "test_to": "2026-11-18",
+        "mae_model": 52936,
+        "mae_naive": 57462,
+        "mae_drift": 57696,
+        "rmse_model": 67017,
+        "rmse_naive": 75338,
+        "mape_model_pct": 7.91,
+        "mape_naive_pct": 8.5,
+        "improvement_vs_naive_pct": 7.9,
+        "mae_diff_ci95": [
+          1304,
+          8490
+        ],
+        "coverage80_pct": 74.5
+      },
+      "20": {
+        "test_origins": 518,
+        "test_from": "2024-10-01",
+        "test_to": "2026-10-27",
+        "mae_model": 112392,
+        "mae_naive": 115238,
+        "mae_drift": 116175,
+        "rmse_model": 140019,
+        "rmse_naive": 142591,
+        "mape_model_pct": 18.89,
+        "mape_naive_pct": 18.81,
+        "improvement_vs_naive_pct": 2.5,
+        "mae_diff_ci95": [
+          -3820,
+          9339
+        ],
+        "coverage80_pct": 79.9
+      }
+    }
+  }
+}
