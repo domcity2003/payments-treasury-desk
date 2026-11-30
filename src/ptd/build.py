@@ -84,14 +84,15 @@ def main() -> int:
         max_book_minus_bank=q("select max(abs(book_minus_bank)) from marts.mart_cash_position_daily")[0][0],
         controls=[dict(zip(["control_id", "test", "population", "exceptions"], r))
                   for r in q("select * from marts.mart_control_tests order by 1")],
-        aging=dict(q("select aging_bucket, count(*) from recon.rec_exceptions group by 1")),
-        reasons=dict(q("select reason_code, count(*) from recon.rec_exceptions group by 1 order by 2 desc")),
+        aging=dict(q("select aging_bucket, count(*) from recon.rec_exceptions group by 1 order by 1")),
+        reasons=dict(q("select reason_code, count(*) from recon.rec_exceptions group by 1 order by 2 desc, 1")),
     )
     con.close()
     headline = dict(data=info, loaded=loaded, dbt=counts, recon=sc, recon_half_cent=sens, warehouse=extra,
                     treasury_synthetic=tr, treasury_dts=dt)
     (RESULTS / "headline.json").write_text(json.dumps(headline, indent=2, default=str))
-    from . import report
+    from . import charts, report
+    charts.build(json.loads(json.dumps(headline, default=str)))
     report.render(json.loads(json.dumps(headline, default=str)))
     print("done. headline numbers: results/headline.json ; README.md rendered ; dashboard/index.html")
     return 0

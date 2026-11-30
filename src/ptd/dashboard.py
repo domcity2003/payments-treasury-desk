@@ -36,7 +36,9 @@ def export_powerbi(con) -> list[str]:
         "backtest_weekly": "select * from treasury.backtest_weekly",
     }
     for name, q in tables.items():
-        con.execute(q).df().to_csv(PBI / f"{name}.csv", index=False)
+        df = con.execute(q).df()
+        df = df.sort_values(list(df.columns), kind="mergesort")  # fixed row order: identical CSVs on every rebuild
+        df.to_csv(PBI / f"{name}.csv", index=False)
     (PBI / "README.md").write_text(
         "# Power BI export\n\nCSV tables from the warehouse. In Power BI Desktop: Get Data > Folder, point at this "
         "folder, then relate `exceptions[key]`, `suspense_aging[key]` and `cash_position_daily[statement_date]` "
