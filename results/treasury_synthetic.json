@@ -1,0 +1,48 @@
+{
+  "backtest": {
+    "origins": 14,
+    "obs": 182,
+    "weekly_mae_model": 32635,
+    "weekly_mae_naive": 26190,
+    "weekly_mae_naive_last_week": 44061,
+    "weekly_improvement_pct": -24.6,
+    "weekly_mae_diff_ci95": [
+      -8854,
+      -4431
+    ],
+    "cum13_mae_model": 91055,
+    "cum13_mae_naive": 97952,
+    "cum13_improvement_pct": 7.0,
+    "coverage80_weekly_pct": 94.5,
+    "coverage90_weekly_pct": 97.8,
+    "coverage90_cum13_pct": 100.0,
+    "daily_mae_model": 55021,
+    "daily_mae_naive20": 60319,
+    "daily_improvement_pct": 8.8,
+    "daily_test_days": 125
+  },
+  "cash_ranges": {
+    "start_cash": 4092533,
+    "as_of": "2026-10-30",
+    "forecast_from": "2026-11-02",
+    "forecast_to": "2027-01-29",
+    "end_balance_p05": 2854390,
+    "end_balance_p50": 3598743,
+    "end_balance_p95": 4352624,
+    "lowest_balance_p05": 2705045,
+    "daily_flow_var95": 114393,
+    "daily_resid_sd": 97393,
+    "prob_cash_below_start_pct": 85.7
+  },
+  "coefficients": {
+    "const": -21744.2,
+    "tue": -16054.7,
+    "wed": 94844.6,
+    "thu": -16131.5,
+    "fri": 30980.6,
+    "first_bday": -13755.2,
+    "mid_payroll": -49330.3,
+    "last_bday": -9919.7,
+    "month_end_window": -5244.8
+  }
+}

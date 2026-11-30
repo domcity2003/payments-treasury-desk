@@ -8,8 +8,6 @@ dependencies = [
   "dbt-duckdb>=1.9",
   "numpy",
   "pandas",
-  "statsmodels",
-  "scipy",
   "matplotlib",
   "requests",
   "bai2",
