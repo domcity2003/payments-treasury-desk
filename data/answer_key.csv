@@ -1,0 +1,100 @@
+break_id,category,break_type,stream,key,expected_date,amount,note
+AK0001,break,TIMING,CARD,PB20251117,2025-11-17,339699.88,bank credit one business day late
+AK0002,break,FEE_MISMATCH,CARD,PB20251118,2025-11-18,433.72,processor fee above contract rate
+AK0003,break,FEE_MISMATCH,CARD,PB20251201,2025-12-01,505.49,processor fee above contract rate
+AK0004,break,TIMING,CARD,PB20251202,2025-12-02,331659.93,bank credit one business day late
+AK0005,benign,BENIGN_ROUNDING,CARD,PB20251204,2025-12-04,0.03,cent-level trailer rounding; should NOT be flagged
+AK0006,break,FEE_MISMATCH,CARD,PB20251222,2025-12-22,439.68,processor fee above contract rate
+AK0007,benign,BENIGN_ROUNDING,CARD,PB20251226,2025-12-26,0.02,cent-level trailer rounding; should NOT be flagged
+AK0008,break,FEE_MISMATCH,CARD,PB20260122,2026-01-22,387.13,processor fee above contract rate
+AK0009,benign,BENIGN_ROUNDING,CARD,PB20260123,2026-01-23,-0.02,cent-level trailer rounding; should NOT be flagged
+AK0010,benign,BENIGN_ROUNDING,CARD,PB20260128,2026-01-28,-0.01,cent-level trailer rounding; should NOT be flagged
+AK0011,break,CUTOFF,CARD,PB20260130,2026-01-30,322694.08,settlement booked in next month
+AK0012,benign,BENIGN_ROUNDING,CARD,PB20260203,2026-02-03,0.01,cent-level trailer rounding; should NOT be flagged
+AK0013,break,FEE_MISMATCH,CARD,PB20260217,2026-02-17,397.01,processor fee above contract rate
+AK0014,benign,BENIGN_ROUNDING,CARD,PB20260306,2026-03-06,-0.01,cent-level trailer rounding; should NOT be flagged
+AK0015,break,TIMING,CARD,PB20260319,2026-03-19,333137.07,bank credit one business day late
+AK0016,break,TIMING,CARD,PB20260402,2026-04-02,322782.55,bank credit one business day late
+AK0017,benign,BENIGN_ROUNDING,CARD,PB20260403,2026-04-03,0.01,cent-level trailer rounding; should NOT be flagged
+AK0018,break,TIMING,CARD,PB20260407,2026-04-07,291256.6,bank credit one business day late
+AK0019,break,FEE_MISMATCH,CARD,PB20260508,2026-05-08,423.63,processor fee above contract rate
+AK0020,break,FEE_MISMATCH,CARD,PB20260519,2026-05-19,433.15,processor fee above contract rate
+AK0021,benign,BENIGN_ROUNDING,CARD,PB20260602,2026-06-02,-0.01,cent-level trailer rounding; should NOT be flagged
+AK0022,break,TIMING,CARD,PB20260604,2026-06-04,334508.09,bank credit one business day late
+AK0023,benign,BENIGN_ROUNDING,CARD,PB20260605,2026-06-05,-0.03,cent-level trailer rounding; should NOT be flagged
+AK0024,break,TIMING,CARD,PB20260609,2026-06-09,283038.11,bank credit one business day late
+AK0025,break,FEE_MISMATCH,CARD,PB20260612,2026-06-12,424.58,processor fee above contract rate
+AK0026,break,FEE_MISMATCH,CARD,PB20260615,2026-06-15,371.55,processor fee above contract rate
+AK0027,break,TIMING,CARD,PB20260616,2026-06-16,284109.39,bank credit one business day late
+AK0028,benign,BENIGN_ROUNDING,CARD,PB20260716,2026-07-16,-0.01,cent-level trailer rounding; should NOT be flagged
+AK0029,break,CUTOFF,CARD,PB20260731,2026-07-31,333423.07,settlement booked in next month
+AK0030,benign,BENIGN_ROUNDING,CARD,PB20260803,2026-08-03,0.01,cent-level trailer rounding; should NOT be flagged
+AK0031,benign,BENIGN_ROUNDING,CARD,PB20260813,2026-08-13,0.03,cent-level trailer rounding; should NOT be flagged
+AK0032,break,FEE_MISMATCH,CARD,PB20260828,2026-08-28,466.55,processor fee above contract rate
+AK0033,break,TIMING,CARD,PB20260901,2026-09-01,365573.14,bank credit one business day late
+AK0034,break,TIMING,CARD,PB20260909,2026-09-09,298684.95,bank credit one business day late
+AK0035,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000102,2026-01-21,549.87,processor netted a chargeback the ledger never recorded
+AK0036,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000280,2026-04-28,161.51,processor netted a chargeback the ledger never recorded
+AK0037,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000338,2026-05-26,867.54,processor netted a chargeback the ledger never recorded
+AK0038,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000343,2026-05-29,354.37,processor netted a chargeback the ledger never recorded
+AK0039,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000460,2026-07-30,357.03,processor netted a chargeback the ledger never recorded
+AK0040,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000468,2026-08-03,81.57,processor netted a chargeback the ledger never recorded
+AK0041,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000471,2026-08-04,592.78,processor netted a chargeback the ledger never recorded
+AK0042,break,UNRECORDED_CHARGEBACK,CHARGEBACK,CB000594,2026-10-07,270.22,processor netted a chargeback the ledger never recorded
+AK0043,break,TIMING,ACH,123456780001223,2025-12-18,5921.94,bank debit posted one business day late
+AK0044,break,TIMING,ACH,123456780001682,2026-01-07,17518.21,bank debit posted one business day late
+AK0045,break,TIMING,ACH,123456780001966,2026-01-16,6533.91,bank debit posted one business day late
+AK0046,break,DUPLICATE_BANK,ACH,123456780003554,2026-03-16,830.91,bank debited the payout twice
+AK0047,break,TIMING,ACH,123456780003822,2026-03-25,3909.87,bank debit posted one business day late
+AK0048,break,TIMING,ACH,123456780003985,2026-03-31,3228.0,bank debit posted one business day late
+AK0049,break,TIMING,ACH,123456780004241,2026-04-09,22189.95,bank debit posted one business day late
+AK0050,break,TIMING,ACH,123456780004384,2026-04-14,812.78,bank debit posted one business day late
+AK0051,break,DUPLICATE_LEDGER,ACH,123456780004539,2026-04-20,2421.32,payout posted twice in the ledger
+AK0052,break,DUPLICATE_LEDGER,ACH,123456780005031,2026-05-06,4119.15,payout posted twice in the ledger
+AK0053,break,TIMING,ACH,123456780005987,2026-06-10,2735.45,bank debit posted one business day late
+AK0054,break,TIMING,ACH,123456780007140,2026-07-23,1538.2,bank debit posted one business day late
+AK0055,break,DUPLICATE_BANK,ACH,123456780007244,2026-07-28,5078.18,bank debited the payout twice
+AK0056,break,TIMING,ACH,123456780008454,2026-09-09,3321.26,bank debit posted one business day late
+AK0057,break,DUPLICATE_BANK,ACH,123456780008527,2026-09-11,5887.78,bank debited the payout twice
+AK0058,break,TIMING,ACH,123456780008860,2026-09-23,5235.97,bank debit posted one business day late
+AK0059,break,DUPLICATE_LEDGER,ACH,123456780008987,2026-09-28,4250.43,payout posted twice in the ledger
+AK0060,break,TIMING,ACH,123456780009188,2026-10-05,9483.78,bank debit posted one business day late
+AK0061,break,DUPLICATE_LEDGER,ACH,123456780009471,2026-10-16,56398.2,payout posted twice in the ledger
+AK0062,break,MISSING_RETURN,RETURN,123456780000972,2025-12-12,6690.13,R02 return never booked in ledger
+AK0063,control,SOD_MANUAL_JE,CONTROL,E0371774,2025-12-15,6690.13,manual suspense journal created and approved by the same user
+AK0064,break,MISSING_RETURN,RETURN,123456780002060,2026-01-23,2335.17,R02 return never booked in ledger
+AK0065,break,MISSING_RETURN,RETURN,123456780002746,2026-02-18,4554.61,R04 return never booked in ledger
+AK0066,break,MISSING_RETURN,RETURN,123456780010139,2026-03-05,456.0,R09 return never booked in ledger
+AK0067,break,MISSING_RETURN,RETURN,123456780003263,2026-03-09,4473.74,R04 return never booked in ledger
+AK0068,break,MISSING_RETURN,RETURN,123456780003327,2026-03-11,6814.82,R04 return never booked in ledger
+AK0069,control,SOD_MANUAL_JE,CONTROL,E0371792,2026-03-12,6814.82,manual suspense journal created and approved by the same user
+AK0070,break,MISSING_RETURN,RETURN,123456780006301,2026-06-25,3150.71,R02 return never booked in ledger
+AK0071,break,MISSING_RETURN,RETURN,123456780010390,2026-09-04,266.0,R09 return never booked in ledger
+AK0072,break,FEE_MISMATCH,FEE,WFW00000006,2025-11-12,15.0,bank wire fee above schedule
+AK0073,break,FEE_MISMATCH,FEE,WFW00000007,2025-11-12,15.0,bank wire fee above schedule
+AK0074,break,FEE_MISMATCH,FEE,WFW00000041,2026-02-23,15.0,bank wire fee above schedule
+AK0075,break,FEE_MISMATCH,FEE,WFW00000046,2026-03-02,15.0,bank wire fee above schedule
+AK0076,break,FEE_MISMATCH,FEE,WFW00000059,2026-04-03,15.0,bank wire fee above schedule
+AK0077,break,TIMING,WIRE,W00000063,2026-04-16,14680.38,bank value dated one business day late
+AK0078,break,FEE_MISMATCH,FEE,WFW00000064,2026-04-20,15.0,bank wire fee above schedule
+AK0079,break,FEE_MISMATCH,FEE,WFW00000072,2026-05-05,15.0,bank wire fee above schedule
+AK0080,break,TIMING,WIRE,W00000080,2026-06-01,23096.09,bank value dated one business day late
+AK0081,break,TIMING,WIRE,W00000090,2026-07-01,18500.0,bank value dated one business day late
+AK0082,break,DUPLICATE_BANK,WIRE,W00000097,2026-07-27,9190.23,bank sent the wire twice
+AK0083,break,FEE_MISMATCH,FEE,WFW00000118,2026-09-16,15.0,bank wire fee above schedule
+AK0084,break,FEE_MISMATCH,FEE,AFEE202603,2026-03-31,75.0,monthly analysis fee above schedule
+AK0085,control,MISSING_SIGNOFF,CONTROL,2025-12-26,2025-12-26,0.0,no reviewer sign-off recorded
+AK0086,control,LATE_SIGNOFF,CONTROL,2026-03-09,2026-03-09,0.0,review signed more than 2 business days late
+AK0087,control,SOD_RECON,CONTROL,2026-03-10,2026-03-10,0.0,preparer and reviewer are the same person
+AK0088,control,MISSING_SIGNOFF,CONTROL,2026-03-17,2026-03-17,0.0,no reviewer sign-off recorded
+AK0089,control,SOD_RECON,CONTROL,2026-04-09,2026-04-09,0.0,preparer and reviewer are the same person
+AK0090,control,LATE_SIGNOFF,CONTROL,2026-04-23,2026-04-23,0.0,review signed more than 2 business days late
+AK0091,control,SOD_RECON,CONTROL,2026-05-11,2026-05-11,0.0,preparer and reviewer are the same person
+AK0092,control,LATE_SIGNOFF,CONTROL,2026-06-12,2026-06-12,0.0,review signed more than 2 business days late
+AK0093,control,SOD_RECON,CONTROL,2026-07-06,2026-07-06,0.0,preparer and reviewer are the same person
+AK0094,control,MISSING_SIGNOFF,CONTROL,2026-07-13,2026-07-13,0.0,no reviewer sign-off recorded
+AK0095,control,LATE_SIGNOFF,CONTROL,2026-07-23,2026-07-23,0.0,review signed more than 2 business days late
+AK0096,control,SOD_RECON,CONTROL,2026-07-30,2026-07-30,0.0,preparer and reviewer are the same person
+AK0097,control,SOD_RECON,CONTROL,2026-08-28,2026-08-28,0.0,preparer and reviewer are the same person
+AK0098,control,MISSING_SIGNOFF,CONTROL,2026-09-22,2026-09-22,0.0,no reviewer sign-off recorded
+AK0099,control,MISSING_SIGNOFF,CONTROL,2026-10-22,2026-10-22,0.0,no reviewer sign-off recorded
